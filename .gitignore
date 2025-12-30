@@ -1,0 +1,65 @@
+# ===============================
+# Python & Virtual Environment
+# ===============================
+venv/
+__pycache__/
+*.pyc
+
+# ===============================
+# MLflow (CRITICAL)
+# ===============================
+mlruns/
+mlartifacts/
+mlflow.db
+
+# ===============================
+# Data
+# ===============================
+#data/**/*
+/data/processed/*
+#!data/**/*.dvc
+!/data/processed/*.dvc
+
+# ===============================
+# Trained models (local only)
+# ===============================
+models/*.joblib
+models/*.pkl
+
+# ===============================
+# OS / Editor
+# ===============================
+.DS_Store
+Thumbs.db
+.vscode/
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# Jupyter
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Reports & Docs
+# ===============================
+monitoring/reports/
+*.pdf
+
+# ===============================
+# Ignore ALL trained model files
+# ===============================
+
+# Ignore model files everywhere
+*.pkl
+*.joblib
+
+# Explicit folders (double safety)
+deployment/*.pkl
+deployment/*.joblib
+
+trained_models/*.pkl
+trained_models/*.joblib

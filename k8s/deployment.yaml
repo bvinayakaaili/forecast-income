@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: savings-ml-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: savings-ml
+  template:
+    metadata:
+      labels:
+        app: savings-ml
+    spec:
+      containers:
+      - name: savings-container
+        image: vinayakaaili/savings-streamlit:1.0
+        ports:
+        - containerPort: 8501
+
